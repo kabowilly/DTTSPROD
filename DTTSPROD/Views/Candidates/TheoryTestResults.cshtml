@@ -1,0 +1,173 @@
+﻿@model DttsLogicLayer.DTO.Test.TheoryTestResultsViewDTO
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+  
+ <style>
+    #myTable {
+        font-size: 12px;
+    }
+</style>
+
+
+<div>
+    <label>From Date:</label>
+    <input type="text" id="TxtTestDOB" />
+    
+    <label>To Date:</label>
+    <input type="text" id="TxtTestDOB2" />
+    
+</div>
+
+
+@using (Html.BeginForm("TheoryTestResultsViewDTO", "Candidates", FormMethod.Post, new { @id = "MaterialSubmission", @class = "form-horizontal" }))
+{
+    @Html.HiddenFor(m => m.Tlsysid, new { @id = "empPK" })
+
+    <div class="clearfix"></div>
+    <div class="tab-content" style="padding-bottom:50px;">
+        <div class="form form-horizontal">
+            <!-- BEGIN FORM-->
+            <div class="form-body-custom">
+                <div class="clearfix"></div>
+@* 
+
+<div class="row">
+
+    <div class="col-md-6">
+        <div class="form-group row">
+            <label class="control-label col-md-4">Station Code <span class="mandatory"></span></label>
+            <div class="col-md-8">
+                @Html.DropDownListFor(model => model.TestlocationList,
+                    new SelectList(Model.TestlocationList, "Tlsysid", "Tlcode"),                 
+                    new {
+                        @class = "form-control",
+                        @id = "TxtempTFld1",
+                        @maxlength = "250",
+                        @autocomplete = "off",
+                        @onchange = "ClearErrLbl(this);"
+                    })
+                <span id="errlblempTFld1" class="help-block" style="color: red"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="form-group row">
+            <label class="control-label col-md-4">Test Location <span class="mandatory"></span></label>
+            <div class="col-md-8">
+                @Html.DropDownListFor(model => model.TestlocationList,
+                    new SelectList(Model.TestlocationList, "Tlcode", "Tlname"),                 
+                    new {
+                        @class = "form-control",
+                        @id = "TxtempTFld1",
+                        @maxlength = "250",
+                        @autocomplete = "off",
+                        @onchange = "ClearErrLbl(this);"
+                    })
+                <span id="errlblempTFld1" class="help-block" style="color: red"></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+ *@
+    <div class="row">
+
+                    <div class="form-actions">
+                        <div align="center">
+                            @* <button type="submit" id="RoleSaveButton" class="btn btn-default" value="Save" onclick="javascript:return Validate();" name="ButtonType">Save</button>
+                            <button class="btn btn-default" type="button" id="RolebtnCancel" onclick="CancelClick('@Url.Action("Employee", "Masters", new { area = "" })');" value="Cancel" name="buttonType">Clear</button> *@
+                        </div>
+                    </div>
+                </div>
+                <div style="width:100%; margin:0 auto;">
+                    <table id="myTable" style="width:100%;">
+                        <thead>
+                            <tr>                              
+                               <th>Candidate</th>
+
+                               <th>Exam Date</th>
+
+                               <th>Time Slot</th>
+
+                               <th>Test Type</th>
+
+                               <th>Nationality</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+
+
+
+
+    <!--FORM------------------------------------------------------------------------------------------------------->
+    @section Scripts {
+        <script type="text/javascript">
+
+            $(document).ready(function () {
+                LoadData();   
+           $('#TxtTestDOB, #TxtTestDOB2').datetimepicker({
+               //format: 'Y-m-d'
+               format: 'd-M-y'
+           });
+
+           $('#TxtTestDOB, #TxtTestDOB2').change(function () {
+                 $("#myTable").DataTable().ajax.reload();
+            });
+
+     });//------------END OF DOT READY
+
+  
+            //=================================================================UserName========================================================================================================
+
+            //Load Employee Data
+            function LoadData() {
+                    //console.log("Initializing DataTable");
+                $("#myTable").DataTable({
+                    "processing": true, // for show progress bar
+                    "serverSide": true, // for process server side
+                    //"filter": false, // this is for disable filter (search box)
+                    "searching": true,
+                    "orderMulti": false, // for disable multiple column at once
+                    "ajax": {
+                        "url": "/Candidates/LoadTheorytestresultsData",
+                        "type": "POST",
+                        "data": function (d) {
+                                d.TxtTestDOB = $('#TxtTestDOB').val();
+                                d.TxtTestDOB2 = $('#TxtTestDOB2').val();
+                              }
+                    },
+                    "columns": [                        
+                        { "data": "cndname", "name": "cndname", "autoWidth": true },
+                        { "data": "htbdate2", "name": "htbdate2", "autoWidth": true }, 
+                        { "data": "htbtimeslot", "name": "htbtimeslot", "autoWidth": true }, 
+                        { "data": "dlccode", "name": "dlccode", "autoWidth": true },
+                        { "data": "ntydesc", "name": "ntydesc", "autoWidth": true },
+                        {
+                            "data": "tlsysid", "name": "tlsysid",
+                            "render": function (tlsysid, type, full, meta) {
+                                return '<div style="float:left;"> <a style="padding:15px;" href="/Masters/EditUserRoles/' + tlsysid + '" ></a> </div>';
+                            }, orderable: false
+                        }
+                    ],
+                    "order": [[2, "DESC"]]
+                })
+
+                //alert('Willy2')
+            }
+
+        </script>
+    }
+</body>
+</html>

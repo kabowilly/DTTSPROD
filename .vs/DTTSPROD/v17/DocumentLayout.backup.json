@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttsprod\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|solutionrelative:dttsprod\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5397C8B9-3AAD-4D4E-BC69-1CD8CB777B12}|DttsDataLayer\\DttsDataLayer.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttsdatalayer\\maruoramodel\\theorytestresultsview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5397C8B9-3AAD-4D4E-BC69-1CD8CB777B12}|DttsDataLayer\\DttsDataLayer.csproj|solutionrelative:dttsdatalayer\\maruoramodel\\theorytestresultsview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5397C8B9-3AAD-4D4E-BC69-1CD8CB777B12}|DttsDataLayer\\DttsDataLayer.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttsdatalayer\\maruoramodel\\dbcontextmaruapula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5397C8B9-3AAD-4D4E-BC69-1CD8CB777B12}|DttsDataLayer\\DttsDataLayer.csproj|solutionrelative:dttsdatalayer\\maruoramodel\\dbcontextmaruapula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttsprod\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|solutionrelative:dttsprod\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5397C8B9-3AAD-4D4E-BC69-1CD8CB777B12}|DttsDataLayer\\DttsDataLayer.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttsdatalayer\\collection\\get\\theorytestresultsviewdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5397C8B9-3AAD-4D4E-BC69-1CD8CB777B12}|DttsDataLayer\\DttsDataLayer.csproj|solutionrelative:dttsdatalayer\\collection\\get\\theorytestresultsviewdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttsprod\\controllers\\dtts\\maru\\candidate\\candidatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|solutionrelative:dttsprod\\controllers\\dtts\\maru\\candidate\\candidatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3AA48C8-E47C-4272-A94A-13F183D96CE5}|DttsLogicLayer\\DttsLogicLayer.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttslogiclayer\\serivices\\candidateservices\\theorytestresultsviewsrv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3AA48C8-E47C-4272-A94A-13F183D96CE5}|DttsLogicLayer\\DttsLogicLayer.csproj|solutionrelative:dttslogiclayer\\serivices\\candidateservices\\theorytestresultsviewsrv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttsprod\\views\\candidates\\theorytestresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|solutionrelative:dttsprod\\views\\candidates\\theorytestresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3AA48C8-E47C-4272-A94A-13F183D96CE5}|DttsLogicLayer\\DttsLogicLayer.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttslogiclayer\\dto\\test\\theorytestresultsviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3AA48C8-E47C-4272-A94A-13F183D96CE5}|DttsLogicLayer\\DttsLogicLayer.csproj|solutionrelative:dttslogiclayer\\dto\\test\\theorytestresultsviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|c:\\users\\willy\\documents\\sourc\\dttsprod\\dttsprod\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2285A7D4-E828-407E-A4D1-35DFB49BCFC6}|DTTSPROD\\DTTSPROD.csproj|solutionrelative:dttsprod\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DTTSPROD\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\appsettings.Development.json",
+              "RelativeToolTip": "DTTSPROD\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T09:41:49.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TheoryTestResultsViewDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsLogicLayer\\DTO\\Test\\TheoryTestResultsViewDTO.cs",
+              "RelativeDocumentMoniker": "DttsLogicLayer\\DTO\\Test\\TheoryTestResultsViewDTO.cs",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsLogicLayer\\DTO\\Test\\TheoryTestResultsViewDTO.cs",
+              "RelativeToolTip": "DttsLogicLayer\\DTO\\Test\\TheoryTestResultsViewDTO.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:42:55.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TheoryTestResults.cshtml",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\Views\\Candidates\\TheoryTestResults.cshtml",
+              "RelativeDocumentMoniker": "DTTSPROD\\Views\\Candidates\\TheoryTestResults.cshtml",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\Views\\Candidates\\TheoryTestResults.cshtml",
+              "RelativeToolTip": "DTTSPROD\\Views\\Candidates\\TheoryTestResults.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAJgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T12:19:21.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\Program.cs",
+              "RelativeDocumentMoniker": "DTTSPROD\\Program.cs",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\Program.cs",
+              "RelativeToolTip": "DTTSPROD\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:03:10.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TheoryTestResultsViewDL.cs",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsDataLayer\\Collection\\Get\\TheoryTestResultsViewDL.cs",
+              "RelativeDocumentMoniker": "DttsDataLayer\\Collection\\Get\\TheoryTestResultsViewDL.cs",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsDataLayer\\Collection\\Get\\TheoryTestResultsViewDL.cs",
+              "RelativeToolTip": "DttsDataLayer\\Collection\\Get\\TheoryTestResultsViewDL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:39:52.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DTTSPROD\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DTTSPROD\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAGEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T10:06:44.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CandidatesController.cs",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\Controllers\\DTTS\\Maru\\Candidate\\CandidatesController.cs",
+              "RelativeDocumentMoniker": "DTTSPROD\\Controllers\\DTTS\\Maru\\Candidate\\CandidatesController.cs",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DTTSPROD\\Controllers\\DTTS\\Maru\\Candidate\\CandidatesController.cs",
+              "RelativeToolTip": "DTTSPROD\\Controllers\\DTTS\\Maru\\Candidate\\CandidatesController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:53:16.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TheoryTestResultsViewSrv.cs",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsLogicLayer\\Serivices\\CandidateServices\\TheoryTestResultsViewSrv.cs",
+              "RelativeDocumentMoniker": "DttsLogicLayer\\Serivices\\CandidateServices\\TheoryTestResultsViewSrv.cs",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsLogicLayer\\Serivices\\CandidateServices\\TheoryTestResultsViewSrv.cs",
+              "RelativeToolTip": "DttsLogicLayer\\Serivices\\CandidateServices\\TheoryTestResultsViewSrv.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:21:25.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Theorytestresultsview.cs",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsDataLayer\\MaruOraModel\\Theorytestresultsview.cs",
+              "RelativeDocumentMoniker": "DttsDataLayer\\MaruOraModel\\Theorytestresultsview.cs",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsDataLayer\\MaruOraModel\\Theorytestresultsview.cs",
+              "RelativeToolTip": "DttsDataLayer\\MaruOraModel\\Theorytestresultsview.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:15:02.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbContextMaruapula.cs",
+              "DocumentMoniker": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsDataLayer\\MaruOraModel\\DbContextMaruapula.cs",
+              "RelativeDocumentMoniker": "DttsDataLayer\\MaruOraModel\\DbContextMaruapula.cs",
+              "ToolTip": "C:\\Users\\Willy\\Documents\\sourc\\DTTSPROD\\DttsDataLayer\\MaruOraModel\\DbContextMaruapula.cs",
+              "RelativeToolTip": "DttsDataLayer\\MaruOraModel\\DbContextMaruapula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T19:54:17.7Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
